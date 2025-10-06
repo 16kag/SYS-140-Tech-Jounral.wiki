@@ -13,4 +13,4 @@ Assignment: Week 6 - PC Purchase
 | ASRock Challenger D Radeon RX 6600 8GB | 1 | $229.99         | Rationale     |
 | NZXT H6 Flow ATX Mid Tower Case        | 1 | $69.98         | Rationale     |
 | MSI MAG A850GL                         | 1 | $109.98         | Rationale     |
-| Total Cost    |               |               |  $997.50    |   
+| Total Cost    |               |$997.50            |    |   
