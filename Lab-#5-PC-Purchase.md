@@ -4,7 +4,7 @@ Assignment: Week 6 - PC Purchase
 2. Complete the table below with your quote.
 
 | Computer Component  | Quantity | Price | Rationale for Component |
-| ----------- | ----------- | ----------- | ----------- |
+|  -----------  |  -----------  |  -----------  |  -----------  |
 | Content Cell  | Content Cell  | $0.00         | Rationale     |
 | Content Cell  | Content Cell  | $0.00         | Rationale     |
 | Content Cell  | Content Cell  | $0.00         | Rationale     |
@@ -13,4 +13,4 @@ Assignment: Week 6 - PC Purchase
 | Content Cell  | Content Cell  | $0.00         | Rationale     |
 | Content Cell  | Content Cell  | $0.00         | Rationale     |
 | Content Cell  | Content Cell  | $0.00         | Rationale     |
-| Total Cost      |                       |                   |                      |   
+| Total Cost    |               |               |               |   
